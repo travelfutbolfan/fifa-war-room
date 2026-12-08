@@ -304,3 +304,11 @@
 .war .lang:last-child { border-right: 0; }
 .war .lang.on { background: var(--color-fg); color: var(--color-bg); }
 .war .lang:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+
+/* quiet tip line under the socials bar */
+.bottom .tipline { grid-column: 1 / -1; justify-self: end; margin: 2px 4px 0; font-size: 13px; color: var(--color-fg-muted); }
+.war .tip-coffee { display: inline-block; margin-left: 4px; padding: 4px 12px; border-radius: 999px; background: #FFDD00; color: #111; font-weight: 700; text-decoration: none; }
+.war .tip-coffee:hover { filter: brightness(1.05); }
+.war .tip-coffee:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+@media (max-width: 920px) { .bottom .tipline { justify-self: start; margin-left: 0; } }
+@media print { .tipline { display: none; } }
