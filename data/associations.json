@@ -28,15 +28,15 @@
  {
   "name": "Armenia",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Armenia",
-  "date": null,
-  "notes": "Confederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Al Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-18",
+  "notes": "The Football Federation of Armenia backed Philippe Diallo for FIFA president (reported Nov 18, 2026). The report says it told FIFA in August it would not support Infantino.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "PAN.am, Nov 18, 2026: Armenian federation backs Diallo|https://www.pan.am/en/627703\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Armenia",
-  "notes_es": "Confederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Al Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La Federación de Fútbol de Armenia respaldó a Philippe Diallo para la presidencia de la FIFA (informado el 18 nov 2026). Según el informe, en agosto comunicó a la FIFA que no apoyaría a Infantino.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "PAN.am, 18 nov 2026: la federación armenia respalda a Diallo|https://www.pan.am/en/627703\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Austria",
@@ -171,15 +171,15 @@
  {
   "name": "England",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "United Kingdom",
-  "date": "2026-08-06",
-  "notes": "The FA withdrew its support for Infantino's fourth term (reported Aug 3-6, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-19",
+  "notes": "Inside World Football reported on Nov 19, 2026 that the English FA confirmed it will back Philippe Diallo for FIFA president.\nThe FA withdrew its support for Infantino's fourth term (reported Aug 3-6, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Inside World Football, Nov 19, 2026: English FA to back Diallo|https://www.insideworldfootball.com/2026/11/19/fa-president-debbie-hewitt-critical-of-infantino-eligibility-challenge/\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Inglaterra",
-  "notes_es": "La FA retiró su apoyo al cuarto mandato de Infantino (informado del 3 al 6 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "Inside World Football informó el 19 nov 2026 que la FA inglesa confirmó que respaldará a Philippe Diallo para la presidencia de la FIFA.\nLa FA retiró su apoyo al cuarto mandato de Infantino (informado del 3 al 6 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Inside World Football, 19 nov 2026: la FA inglesa respaldará a Diallo|https://www.insideworldfootball.com/2026/11/19/fa-president-debbie-hewitt-critical-of-infantino-eligibility-challenge/\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Estonia",
@@ -227,11 +227,11 @@
   "position": "Diallo, declared",
   "feat": "France",
   "date": "2026-11-19",
-  "notes": "The French federation (FFF) is Diallo's own. He was nominated with UEFA's backing and FIFA confirmed his candidacy on Nov 19, 2026.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "FIFA media release on the three candidatures|https://inside.fifa.com/organisation/media-releases/three-candidatures-for-next-years-presidential-election\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "notes": "The French federation (FFF) is Diallo's own. He was nominated with UEFA's backing and FIFA confirmed his candidacy on Nov 19, 2026.\nThe FFF unanimously withdrew its earlier support for Infantino on Sep 10, 2026.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "FIFA media release on the three candidatures|https://inside.fifa.com/organisation/media-releases/three-candidatures-for-next-years-presidential-election\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election\nAl Jazeera (Reuters), Sep 10, 2026: FFF withdraws support|https://www.aljazeera.com/sports/2026/9/10/french-football-federation-withdraws-support-for-fifa-president-infantino",
   "name_es": "Francia",
-  "notes_es": "La federación francesa (FFF) es la de Diallo. Fue nominado con el respaldo de la UEFA y la FIFA confirmó su candidatura el 19 nov 2026.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Comunicado de la FIFA sobre las tres candidaturas|https://inside.fifa.com/organisation/media-releases/three-candidatures-for-next-years-presidential-election\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La federación francesa (FFF) es la de Diallo. Fue nominado con el respaldo de la UEFA y la FIFA confirmó su candidatura el 19 nov 2026.\nLa FFF retiró por unanimidad su apoyo previo a Infantino el 10 sep 2026.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Comunicado de la FIFA sobre las tres candidaturas|https://inside.fifa.com/organisation/media-releases/three-candidatures-for-next-years-presidential-election\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election\nAl Jazeera (Reuters), 10 sep 2026: la FFF retira su apoyo|https://www.aljazeera.com/sports/2026/9/10/french-football-federation-withdraws-support-for-fifa-president-infantino"
  },
  {
   "name": "Georgia",
@@ -249,15 +249,15 @@
  {
   "name": "Germany",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Germany",
-  "date": null,
-  "notes": "President Bernd Neuendorf declined to sign a letter endorsing Infantino (reported Jul 15, 2026). No formal withdrawal listed.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-18",
+  "notes": "DFB President Bernd Neuendorf said on Nov 18, 2026 the DFB is fully behind Philippe Diallo's bid for FIFA president, after meeting Diallo.\nPresident Bernd Neuendorf declined to sign a letter endorsing Infantino (reported Jul 15, 2026). No formal withdrawal listed.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Reuters via bdnews24, Nov 18, 2026: German FA backs Diallo|https://bdnews24.com/world/lj7ctwvy5m\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Alemania",
-  "notes_es": "El presidente Bernd Neuendorf se negó a firmar una carta de respaldo a Infantino (informado el 15 jul 2026). No consta una retirada formal.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "El presidente de la DFB, Bernd Neuendorf, dijo el 18 nov 2026 que la DFB respalda plenamente la candidatura de Philippe Diallo a la presidencia de la FIFA, tras reunirse con Diallo.\nEl presidente Bernd Neuendorf se negó a firmar una carta de respaldo a Infantino (informado el 15 jul 2026). No consta una retirada formal.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Reuters vía bdnews24, 18 nov 2026: la federación alemana respalda a Diallo|https://bdnews24.com/world/lj7ctwvy5m\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Gibraltar",
@@ -457,15 +457,15 @@
  {
   "name": "Netherlands",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Netherlands",
-  "date": "2026-08-30",
-  "notes": "KNVB withdrew support and called for new FIFA leadership from 2027 (Aug 30, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-16",
+  "notes": "KNVB said on Nov 16, 2026 it backs Philippe Diallo for FIFA president, alongside UEFA and the other European federations.\nKNVB withdrew support and called for new FIFA leadership from 2027 (Aug 30, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "KNVB statement, Nov 16, 2026: KNVB backs Diallo|https://www.knvb.nl/node/72456\nnieuws.nl (ANP), Nov 16, 2026: KNVB backs Diallo|https://nieuws.nl/voetbal/knvb-steunt-diallo-in-verkiezingen-voor-voorzitter-van-fifa\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Países Bajos",
-  "notes_es": "La KNVB retiró su apoyo y pidió un nuevo liderazgo en la FIFA a partir de 2027 (30 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La KNVB dijo el 16 nov 2026 que respalda a Philippe Diallo para la presidencia de la FIFA, junto con la UEFA y las demás federaciones europeas.\nLa KNVB retiró su apoyo y pidió un nuevo liderazgo en la FIFA a partir de 2027 (30 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Comunicado de la KNVB, 16 nov 2026: la KNVB respalda a Diallo|https://www.knvb.nl/node/72456\nnieuws.nl (ANP), 16 nov 2026: la KNVB respalda a Diallo|https://nieuws.nl/voetbal/knvb-steunt-diallo-in-verkiezingen-voor-voorzitter-van-fifa\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "North Macedonia",
@@ -496,15 +496,15 @@
  {
   "name": "Norway",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Norway",
-  "date": "2026-08-07",
-  "notes": "Withdrew support and called for Infantino to resign (Aug 7, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-17",
+  "notes": "Federation president Lise Klaveness told NTB that Norway is completely behind Philippe Diallo (Nov 17, 2026).\nWithdrew support and called for Infantino to resign (Aug 7, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Sweden Herald, Nov 17, 2026: Norway backs Diallo|https://swedenherald.com/article/norway-backs-philippe-diallo-in-challenge-to-fifa-president-gianni-infantino\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Noruega",
-  "notes_es": "Retiró su apoyo y pidió la renuncia de Infantino (7 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La presidenta de la federación, Lise Klaveness, dijo a NTB que Noruega respalda por completo a Philippe Diallo (17 nov 2026).\nRetiró su apoyo y pidió la renuncia de Infantino (7 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Sweden Herald, 17 nov 2026: Noruega respalda a Diallo|https://swedenherald.com/article/norway-backs-philippe-diallo-in-challenge-to-fifa-president-gianni-infantino\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Poland",
@@ -551,12 +551,12 @@
   "status": "diallo_b",
   "position": "Diallo, via UEFA",
   "feat": "Romania",
-  "date": null,
-  "notes": "Withdrew support for Infantino. Date not listed in the source.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-08-26",
+  "notes": "The federation (FRF) announced on Aug 26, 2026 that it will not support Infantino for a new term.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Romania Insider, Aug 28, 2026: FRF withdraws support|https://www.romania-insider.com/romanian-football-federation-withdraws-support-fifa-head-2026\nInside World Football, Aug 27, 2026: FRF loses confidence in Infantino|https://www.insideworldfootball.com/2026/08/27/frf-loses-confidence-in-fifa-president-gianni-infantino/\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Rumania",
-  "notes_es": "Retiró su apoyo a Infantino. La fuente no indica la fecha.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La federación (FRF) anunció el 26 ago 2026 que no apoyará a Infantino para un nuevo mandato.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Romania Insider, 28 ago 2026: la FRF retira su apoyo|https://www.romania-insider.com/romanian-football-federation-withdraws-support-fifa-head-2026\nInside World Football, 27 ago 2026: la FRF pierde la confianza en Infantino|https://www.insideworldfootball.com/2026/08/27/frf-loses-confidence-in-fifa-president-gianni-infantino/\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Russia",
@@ -668,12 +668,12 @@
   "status": "diallo_b",
   "position": "Diallo, via UEFA",
   "feat": "Switzerland",
-  "date": null,
-  "notes": "Had not withdrawn support for Infantino as of Aug 3, 2026, and said it would keep reviewing. Infantino and challenger Ramon Vega are both Swiss.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-09-30",
+  "notes": "Withdrew the support it declared in June 2026 for Infantino's candidacy (reported Sep 30, 2026). Infantino and challenger Ramon Vega are both Swiss.\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Korea Herald (AFP), Oct 1, 2026: Swiss FA withdraws support|https://www.koreaherald.com/article/10889973\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Suiza",
-  "notes_es": "No había retirado su apoyo a Infantino al 3 ago 2026 y dijo que seguiría evaluando. Infantino y el aspirante Ramon Vega son ambos suizos.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "Retiró el apoyo que había declarado en junio de 2026 a la candidatura de Infantino (informado el 30 sep 2026). Infantino y el aspirante Ramon Vega son ambos suizos.\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Korea Herald (AFP), 1 oct 2026: la federación suiza retira su apoyo|https://www.koreaherald.com/article/10889973\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Turkey",
@@ -704,15 +704,15 @@
  {
   "name": "Wales",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "United Kingdom",
-  "date": "2026-08-03",
-  "notes": "Withdrew support for Infantino (2026-08-03).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-19",
+  "notes": "The Football Association of Wales said on Nov 19, 2026 it supports Philippe Diallo's candidacy for FIFA president.\nWithdrew support for Infantino (2026-08-03).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "FAW statement, Nov 19, 2026: FAW supports Diallo|https://faw.cymru/news/faw-supports-philippe-diallo-for-fifa-president/\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Gales",
-  "notes_es": "Retiró su apoyo a Infantino (3 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La Asociación de Fútbol de Gales dijo el 19 nov 2026 que apoya la candidatura de Philippe Diallo a la presidencia de la FIFA.\nRetiró su apoyo a Infantino (3 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Comunicado de la FAW, 19 nov 2026: la FAW apoya a Diallo|https://faw.cymru/news/faw-supports-philippe-diallo-for-fifa-president/\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Algeria",
@@ -1510,54 +1510,54 @@
  {
   "name": "China PR",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "China",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "China",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Chinese Taipei",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Taiwan",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Taipéi Chino",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Guam",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Guam",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Guam",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Hong Kong",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Hong Kong",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Hong Kong",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "India",
@@ -1692,15 +1692,15 @@
  {
   "name": "Macau",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Macao",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Macao",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Malaysia",
@@ -1734,12 +1734,12 @@
   "status": "inf_d",
   "position": "Infantino, declared",
   "feat": "Mongolia",
-  "date": null,
-  "notes": "Publicly endorsed Infantino for 2027-2031.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nPublicly endorsed Infantino for 2027-2031.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Mongolia",
-  "notes_es": "Respaldó públicamente a Infantino para 2027-2031.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nRespaldó públicamente a Infantino para 2027-2031.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Myanmar",
@@ -1770,15 +1770,15 @@
  {
   "name": "North Korea",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "North Korea",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Corea del Norte",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Oman",
@@ -1874,15 +1874,15 @@
  {
   "name": "South Korea",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "South Korea",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-07",
+  "notes": "East Asian Football Federation statement (Dec 7, 2026): this association endorses Infantino's re-election in 2027.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "EAFF, Dec 7, 2026: 83rd Executive Committee Meeting|https://eaff.com/news/9139.html\nAFP via theScore: China, North Korea back Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Corea del Sur",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "Comunicado de la Federación de Fútbol de Asia Oriental (7 dic 2026): esta asociación respalda la reelección de Infantino en 2027.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "EAFF, 7 dic 2026: 83.ª reunión del Comité Ejecutivo|https://eaff.com/news/9139.html\nAFP vía theScore: China y Corea del Norte respaldan a Infantino|https://www.thescore.com/news/3678736/china-north-korea-back-infantino-for-re-election-as-fifa-boss\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Sri Lanka",

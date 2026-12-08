@@ -1,5 +1,75 @@
 [
  {
+  "id": 40,
+  "date": "2026-12-07",
+  "kind": "endorsement",
+  "headline": "Eight East Asian associations endorse Infantino's re-election in EAFF statement",
+  "members": "China PR|Chinese Taipei|North Korea|Guam|Hong Kong|South Korea|Macau|Mongolia",
+  "outlet": "EAFF",
+  "url": "https://eaff.com/news/9139.html",
+  "headline_es": "Ocho asociaciones de Asia Oriental respaldan la reelección de Infantino en un comunicado de la EAFF"
+ },
+ {
+  "id": 34,
+  "date": "2026-11-30",
+  "kind": "note",
+  "headline": "UEFA calls for independent inquiry into claims a FIFA official pressured the KNVB to endorse Infantino; FIFA denies wrongdoing",
+  "members": "",
+  "outlet": "Inside World Football",
+  "url": "https://www.insideworldfootball.com/2026/11/30/uefa-demands-probe-into-fifa-staffer-mammadov-pressuring-fas-to-vote-for-infantino/",
+  "headline_es": "La UEFA pide una investigación independiente sobre denuncias de que un funcionario de la FIFA presionó a la KNVB para respaldar a Infantino; la FIFA niega irregularidades"
+ },
+ {
+  "id": 35,
+  "date": "2026-11-21",
+  "kind": "bloc",
+  "headline": "CAF President Patrice Motsepe says all 54 member associations unanimously support Infantino",
+  "members": "conf:CAF",
+  "outlet": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/11/21/diallo-present-as-africa-football-boss-motsepe-reiterates-infantino-support",
+  "headline_es": "El presidente de la CAF, Patrice Motsepe, dice que las 54 asociaciones miembro apoyan por unanimidad a Infantino"
+ },
+ {
+  "id": 30,
+  "date": "2026-11-20",
+  "kind": "bloc",
+  "headline": "CONMEBOL's 10 associations reaffirm support for Infantino's re-election",
+  "members": "conf:CONMEBOL",
+  "outlet": "ESPN",
+  "url": "https://espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
+  "headline_es": "Las 10 asociaciones de la CONMEBOL reafirman su apoyo a la reelección de Infantino"
+ },
+ {
+  "id": 38,
+  "date": "2026-11-19",
+  "kind": "endorsement",
+  "headline": "English FA confirms it will back Diallo for FIFA president",
+  "members": "England",
+  "outlet": "Inside World Football",
+  "url": "https://www.insideworldfootball.com/2026/11/19/fa-president-debbie-hewitt-critical-of-infantino-eligibility-challenge/",
+  "headline_es": "La FA inglesa confirma que respaldará a Diallo para la presidencia de la FIFA"
+ },
+ {
+  "id": 37,
+  "date": "2026-11-19",
+  "kind": "endorsement",
+  "headline": "Football Association of Wales endorses Diallo for FIFA president",
+  "members": "Wales",
+  "outlet": "FAW",
+  "url": "https://faw.cymru/news/faw-supports-philippe-diallo-for-fifa-president/",
+  "headline_es": "La Asociación de Fútbol de Gales respalda a Diallo para la presidencia de la FIFA"
+ },
+ {
+  "id": 31,
+  "date": "2026-11-19",
+  "kind": "endorsement",
+  "headline": "Union of Arab Football Associations (UAFA) backs Infantino for another term as FIFA president",
+  "members": "",
+  "outlet": "Reuters via bdnews24",
+  "url": "https://bdnews24.com/sport/7447xy4ovl",
+  "headline_es": "La Unión de Asociaciones Árabes de Fútbol (UAFA) respalda a Infantino para otro mandato como presidente de la FIFA"
+ },
+ {
   "date": "2026-11-19",
   "kind": "candidacy",
   "headline": "FIFA names three candidatures: Diallo, Infantino and Tashima",
@@ -10,14 +80,24 @@
   "headline_es": "La FIFA confirma tres candidaturas: Diallo, Infantino y Tashima"
  },
  {
+  "id": 36,
   "date": "2026-11-18",
-  "kind": "candidacy",
-  "headline": "Japan's Kozo Tashima formally submits his nomination",
-  "members": "Japan",
-  "outlet": "Al Jazeera",
-  "url": "https://www.aljazeera.com/sports/2026/11/19/fifa-confirms-diallo-tashima-as-infantinos-challengers-at-2027-election",
-  "id": 2,
-  "headline_es": "El japonés Kozo Tashima presenta formalmente su candidatura"
+  "kind": "endorsement",
+  "headline": "Football Federation of Armenia backs Diallo for FIFA president",
+  "members": "Armenia",
+  "outlet": "PAN.am",
+  "url": "https://www.pan.am/en/627703",
+  "headline_es": "La Federación de Fútbol de Armenia respalda a Diallo para la presidencia de la FIFA"
+ },
+ {
+  "id": 29,
+  "date": "2026-11-18",
+  "kind": "endorsement",
+  "headline": "German FA (DFB) says it is fully behind Diallo's FIFA presidency bid",
+  "members": "Germany",
+  "outlet": "Reuters via bdnews24",
+  "url": "https://bdnews24.com/world/lj7ctwvy5m",
+  "headline_es": "La federación alemana (DFB) dice que respalda plenamente la candidatura de Diallo a la presidencia de la FIFA"
  },
  {
   "date": "2026-11-18",
@@ -30,6 +110,26 @@
   "headline_es": "Vence el plazo de nominaciones; Ramon Vega no está entre los candidatos que nombró la FIFA"
  },
  {
+  "date": "2026-11-18",
+  "kind": "candidacy",
+  "headline": "Japan's Kozo Tashima formally submits his nomination",
+  "members": "Japan",
+  "outlet": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/11/19/fifa-confirms-diallo-tashima-as-infantinos-challengers-at-2027-election",
+  "id": 2,
+  "headline_es": "El japonés Kozo Tashima presenta formalmente su candidatura"
+ },
+ {
+  "id": 39,
+  "date": "2026-11-17",
+  "kind": "endorsement",
+  "headline": "Norway's federation backs Diallo for FIFA president",
+  "members": "Norway",
+  "outlet": "Sweden Herald",
+  "url": "https://swedenherald.com/article/norway-backs-philippe-diallo-in-challenge-to-fifa-president-gianni-infantino",
+  "headline_es": "La federación de Noruega respalda a Diallo para la presidencia de la FIFA"
+ },
+ {
   "date": "2026-11-17",
   "kind": "candidacy",
   "headline": "Philippe Diallo accepts UEFA's invitation to run",
@@ -40,6 +140,16 @@
   "headline_es": "Philippe Diallo acepta la invitación de la UEFA a postularse"
  },
  {
+  "id": 32,
+  "date": "2026-11-16",
+  "kind": "endorsement",
+  "headline": "Netherlands' KNVB backs Diallo for FIFA president",
+  "members": "Netherlands",
+  "outlet": "KNVB",
+  "url": "https://www.knvb.nl/node/72456",
+  "headline_es": "La KNVB de los Países Bajos respalda a Diallo para la presidencia de la FIFA"
+ },
+ {
   "date": "2026-11-16",
   "kind": "bloc",
   "headline": "UEFA says its associations unanimously back Diallo",
@@ -48,6 +158,16 @@
   "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "id": 5,
   "headline_es": "La UEFA dice que sus asociaciones respaldan por unanimidad a Diallo"
+ },
+ {
+  "id": 33,
+  "date": "2026-11-06",
+  "kind": "endorsement",
+  "headline": "Caribbean Football Union (CFU) says it will back Infantino for another term as FIFA president",
+  "members": "",
+  "outlet": "Associated Press via La Nación",
+  "url": "https://www.lanacion.com.ar/usa/caribbean-football-union-endorses-infantino-for-another-term-as-fifa-president-nid06112026/",
+  "headline_es": "La Unión Caribeña de Fútbol (CFU) dice que respaldará a Infantino para otro mandato como presidente de la FIFA"
  },
  {
   "date": "2026-10-23",
@@ -70,6 +190,26 @@
   "headline_es": "Ramon Vega anuncia que desafiará a Infantino"
  },
  {
+  "id": 26,
+  "date": "2026-09-30",
+  "kind": "withdrawal",
+  "headline": "Swiss Football Association withdraws the support it declared in June for Infantino",
+  "members": "Switzerland",
+  "outlet": "Korea Herald (AFP)",
+  "url": "https://www.koreaherald.com/article/10889973",
+  "headline_es": "La Asociación Suiza de Fútbol retira el apoyo a Infantino que había declarado en junio"
+ },
+ {
+  "id": 27,
+  "date": "2026-09-10",
+  "kind": "withdrawal",
+  "headline": "French Football Federation unanimously withdraws support for Infantino",
+  "members": "France",
+  "outlet": "Al Jazeera (Reuters)",
+  "url": "https://www.aljazeera.com/sports/2026/9/10/french-football-federation-withdraws-support-for-fifa-president-infantino",
+  "headline_es": "La Federación Francesa de Fútbol retira por unanimidad su apoyo a Infantino"
+ },
+ {
   "date": "2026-08-30",
   "kind": "withdrawal",
   "headline": "Netherlands' KNVB withdraws support and calls for new FIFA leadership",
@@ -78,6 +218,16 @@
   "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
   "id": 8,
   "headline_es": "La KNVB de Países Bajos retira su apoyo y pide un nuevo liderazgo en la FIFA"
+ },
+ {
+  "id": 28,
+  "date": "2026-08-26",
+  "kind": "withdrawal",
+  "headline": "Romanian Football Federation says it will not support Infantino for a new term",
+  "members": "Romania",
+  "outlet": "Romania Insider",
+  "url": "https://www.romania-insider.com/romanian-football-federation-withdraws-support-fifa-head-2026",
+  "headline_es": "La Federación Rumana de Fútbol dice que no apoyará a Infantino para un nuevo mandato"
  },
  {
   "date": "2026-08-26",
@@ -131,16 +281,6 @@
  },
  {
   "date": "2026-08-13",
-  "kind": "withdrawal",
-  "headline": "Republic of Ireland's FAI withdraws support",
-  "members": "Republic of Ireland",
-  "outlet": "Wikipedia (secondary)",
-  "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
-  "id": 14,
-  "headline_es": "La FAI de la República de Irlanda retira su apoyo"
- },
- {
-  "date": "2026-08-13",
   "kind": "endorsement",
   "headline": "Six Arab federations issue a joint statement of full support for Infantino",
   "members": "Morocco|Qatar|Egypt|Mauritania|Lebanon|Sudan",
@@ -148,6 +288,16 @@
   "url": "https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "id": 15,
   "headline_es": "Seis federaciones árabes emiten una declaración conjunta de pleno apoyo a Infantino"
+ },
+ {
+  "date": "2026-08-13",
+  "kind": "withdrawal",
+  "headline": "Republic of Ireland's FAI withdraws support",
+  "members": "Republic of Ireland",
+  "outlet": "Wikipedia (secondary)",
+  "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
+  "id": 14,
+  "headline_es": "La FAI de la República de Irlanda retira su apoyo"
  },
  {
   "date": "2026-08-07",
@@ -172,22 +322,22 @@
  {
   "date": "2026-08-04",
   "kind": "withdrawal",
-  "headline": "Greece's Hellenic Football Federation withdraws support",
-  "members": "Greece",
-  "outlet": "Wikipedia (secondary)",
-  "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
-  "id": 18,
-  "headline_es": "La Federación Helénica de Fútbol de Grecia retira su apoyo"
- },
- {
-  "date": "2026-08-04",
-  "kind": "withdrawal",
   "headline": "Jordan FA says it will not support Infantino",
   "members": "Jordan",
   "outlet": "Wikipedia (secondary)",
   "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
   "id": 19,
   "headline_es": "La Federación de Jordania dice que no apoyará a Infantino"
+ },
+ {
+  "date": "2026-08-04",
+  "kind": "withdrawal",
+  "headline": "Greece's Hellenic Football Federation withdraws support",
+  "members": "Greece",
+  "outlet": "Wikipedia (secondary)",
+  "url": "https://en.wikipedia.org/wiki/77th_FIFA_Congress",
+  "id": 18,
+  "headline_es": "La Federación Helénica de Fútbol de Grecia retira su apoyo"
  },
  {
   "date": "2026-08-03",

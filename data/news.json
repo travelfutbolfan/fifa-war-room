@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": "Eight East Asian associations back Infantino for re-election",
+  "outlet": "EAFF",
+  "url": "https://eaff.com/news/9139.html",
+  "summary": "China PR, Chinese Taipei, DPR Korea, Guam, Hong Kong, Korea Republic, Macau and Mongolia endorsed Gianni Infantino's re-election in a statement from the East Asian Football Federation's 83rd Executive Committee Meeting. Japan, whose federation put forward Kozo Tashima, and the Northern Mariana Islands were not among them.",
+  "headline_es": "Ocho asociaciones de Asia Oriental respaldan la reelección de Infantino",
+  "summary_es": "China, China Taipéi, Corea del Norte, Guam, Hong Kong, Corea del Sur, Macao y Mongolia respaldaron la reelección de Gianni Infantino en un comunicado de la 83.ª reunión del Comité Ejecutivo de la Federación de Fútbol de Asia Oriental. Japón, cuya federación postuló a Kozo Tashima, y las Islas Marianas del Norte no figuraron entre ellas."
+ },
+ {
+  "date": "2026-12-06",
+  "headline": "Diallo sets out FIFA campaign in Belfast and promises 'real change'",
+  "outlet": "Korea Herald (AFP)",
+  "url": "https://koreaherald.com/article/10960864",
+  "summary": "Philippe Diallo gave a campaign speech in Belfast, with Kenny Jean-Marie running the campaign and Mikael Silvestre and El Hadji Diouf joining it. He said several African federations are backing him, without naming them in the report; CAF President Patrice Motsepe has said all 54 members support Infantino.",
+  "headline_es": "Diallo presenta su campaña por la FIFA en Belfast y promete un “cambio real”",
+  "summary_es": "Philippe Diallo dio un discurso de campaña en Belfast; Kenny Jean-Marie dirige la campaña y Mikael Silvestre y El Hadji Diouf se sumaron a ella. Dijo que varias federaciones africanas lo respaldan, sin que el informe las nombre; el presidente de la CAF, Patrice Motsepe, ha dicho que los 54 miembros apoyan a Infantino."
+ },
+ {
+  "date": "2026-11-30",
+  "headline": "UEFA demands independent probe into claims FIFA official pressured KNVB to endorse Infantino",
+  "outlet": "Inside World Football",
+  "url": "https://www.insideworldfootball.com/2026/11/30/uefa-demands-probe-into-fifa-staffer-mammadov-pressuring-fas-to-vote-for-infantino/",
+  "summary": "KNVB secretary general Gijs de Jong said FIFA member associations chief Elkhan Mammadov called him three times in one day before the World Cup seeking a statement of support. UEFA called for an independent inquiry; FIFA rejected any suggestion its officials pressured associations.",
+  "headline_es": "La UEFA exige una investigación independiente sobre denuncias de que un funcionario de la FIFA presionó a la KNVB para respaldar a Infantino",
+  "summary_es": "El secretario general de la KNVB, Gijs de Jong, dijo que el jefe de asociaciones miembro de la FIFA, Elkhan Mammadov, lo llamó tres veces en un mismo día antes del Mundial para pedirle una declaración de apoyo. La UEFA pidió una investigación independiente; la FIFA rechazó cualquier insinuación de que sus funcionarios presionaran a las asociaciones."
+ },
+ {
+  "date": "2026-11-25",
+  "headline": "Tashima says he would serve one four-year term if elected FIFA president",
+  "outlet": "Associated Press",
+  "url": "https://www.news4jax.com/sports/2026/11/25/fifa-presidential-candidate-kohzo-tashima-was-comfortable-wearing-fifas-logo-not-so-much-now/",
+  "summary": "Kozo Tashima said he would serve one four-year term, has spoken with Philippe Diallo by phone and hopes to meet him soon; he did not rule out withdrawing but said he will keep campaigning for now. Reuters reported the same pledge.",
+  "headline_es": "Tashima dice que cumpliría un solo mandato de cuatro años si es elegido presidente de la FIFA",
+  "summary_es": "Kozo Tashima dijo que cumpliría un solo mandato de cuatro años, que ha hablado por teléfono con Philippe Diallo y que espera reunirse pronto con él; no descartó retirarse, pero dijo que por ahora seguirá en campaña. Reuters informó el mismo compromiso."
+ },
+ {
+  "date": "2026-11-21",
+  "headline": "Diallo present as Africa's Motsepe reiterates support for FIFA's Infantino",
+  "outlet": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/11/21/diallo-present-as-africa-football-boss-motsepe-reiterates-infantino-support",
+  "summary": "At CAF's general assembly in Abuja, Patrice Motsepe said all 54 member associations back Infantino's re-election bid.",
+  "headline_es": "Con Diallo presente, Motsepe reitera el apoyo de África a Infantino",
+  "summary_es": "En la asamblea general de la CAF en Abuja, Patrice Motsepe dijo que las 54 asociaciones miembro respaldan la candidatura de Infantino a la reelección."
+ },
+ {
+  "date": "2026-11-19",
+  "headline": "English FA confirms it will back Diallo for FIFA president",
+  "outlet": "Inside World Football",
+  "url": "https://www.insideworldfootball.com/2026/11/19/fa-president-debbie-hewitt-critical-of-infantino-eligibility-challenge/",
+  "summary": "The report says the English FA confirmed it will back Philippe Diallo. FA chair Debbie Hewitt said the FA did not believe a legal challenge to Infantino's eligibility would succeed.",
+  "headline_es": "La FA inglesa confirma que respaldará a Diallo para la presidencia de la FIFA",
+  "summary_es": "Según el informe, la FA inglesa confirmó que respaldará a Philippe Diallo. La presidenta de la FA, Debbie Hewitt, dijo que la FA no creía que una impugnación legal de la elegibilidad de Infantino fuera a prosperar."
+ },
+ {
   "date": "2026-11-19",
   "headline": "FIFA confirms Diallo, Tashima as Infantino's challengers at 2027 election",
   "outlet": "Al Jazeera",
@@ -7,6 +61,15 @@
   "summary": "FIFA named three candidatures. The electoral committee now decides on admission, and member associations are notified of admitted candidates by Feb 18, 2027.",
   "headline_es": "La FIFA confirma a Diallo y Tashima como rivales de Infantino en la elección de 2027",
   "summary_es": "La FIFA nombró tres candidaturas. El comité electoral decidirá ahora sobre su admisión y las asociaciones miembro serán notificadas de los candidatos admitidos antes del 18 de febrero de 2027."
+ },
+ {
+  "date": "2026-11-18",
+  "headline": "German FA backs Diallo for FIFA presidency",
+  "outlet": "Reuters via bdnews24",
+  "url": "https://bdnews24.com/world/lj7ctwvy5m",
+  "summary": "DFB president Bernd Neuendorf said the DFB is fully behind Diallo's bid after meeting him on Wednesday.",
+  "headline_es": "La federación alemana respalda a Diallo para la presidencia de la FIFA",
+  "summary_es": "El presidente de la DFB, Bernd Neuendorf, dijo que la DFB respalda plenamente la candidatura de Diallo tras reunirse con él el miércoles."
  },
  {
   "date": "2026-11-18",
