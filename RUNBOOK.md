@@ -16,6 +16,7 @@ How the dashboard is kept current. Read this first in any new session.
 - The repo's commit list should show an "Update data-as-of date" commit each day, plus a commit for each real change.
 - The site's "Data as of" line should show today's date.
 - If the date is stale, check that the refresh can push to this repo (the session needs push access).
+- Known issue (Dec 8, 2026): scheduled refresh runs have not been able to push here, so the site can fall behind the claude.ai copy. When that happens the refresh sends "Website not updated". The fix is to go to the pinned "Race to 106 — home base" chat and say "sync the site": copy the artifact's associations, events, news and facts data into `data/`, add `*_es` fields for new or changed rows, then commit and push.
 
 ## Data notes
 - Keep 211 associations and confederation sizes (UEFA 55, CAF 54, AFC 46, CONCACAF 35, OFC 11, CONMEBOL 10).
