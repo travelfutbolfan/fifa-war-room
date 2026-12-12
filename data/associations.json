@@ -80,15 +80,15 @@
  {
   "name": "Belgium",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Belgium",
-  "date": null,
-  "notes": "Confederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Al Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-18",
+  "notes": "The Royal Belgian Football Association said it backs Philippe Diallo's candidacy (Nov 18, 2026).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "RBFA, Nov 18, 2026: RBFA supports Philippe Diallo for FIFA President|https://royal-belgian-football-association.prezly.com/rbfa-supports-philippe-diallo-for-fifa-president\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Bélgica",
-  "notes_es": "Confederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Al Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La Real Asociación Belga de Fútbol dijo que respalda la candidatura de Philippe Diallo (18 nov 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "RBFA, 18 nov 2026: la RBFA apoya a Philippe Diallo para la presidencia de la FIFA|https://royal-belgian-football-association.prezly.com/rbfa-supports-philippe-diallo-for-fifa-president\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Bosnia and Herzegovina",
@@ -275,15 +275,15 @@
  {
   "name": "Greece",
   "conf": "UEFA",
-  "status": "diallo_b",
-  "position": "Diallo, via UEFA",
+  "status": "diallo_d",
+  "position": "Diallo, declared",
   "feat": "Greece",
-  "date": "2026-08-04",
-  "notes": "Withdrew support for Infantino (2026-08-04).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
+  "date": "2026-11-17",
+  "notes": "The Hellenic Football Federation sent an official letter backing Philippe Diallo for FIFA president (Nov 17, 2026).\nWithdrew support for Infantino (2026-08-04).\nConfederation: UEFA announced its 55 associations unanimously back Philippe Diallo (Nov 16, 2026).",
+  "sources": "Hellenic Football Federation, Nov 17, 2026: HFF supports Diallo|https://www.epo.gr/en/articles/hff-supports-philippe-diallo-fifa-presidency\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Nov 16, 2026: UEFA backs Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election",
   "name_es": "Grecia",
-  "notes_es": "Retiró su apoyo a Infantino (4 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+  "notes_es": "La Federación Helénica de Fútbol envió una carta oficial en respaldo de Philippe Diallo para la presidencia de la FIFA (17 nov 2026).\nRetiró su apoyo a Infantino (4 ago 2026).\nConfederación: la UEFA anunció que sus 55 asociaciones respaldan por unanimidad a Philippe Diallo (16 nov 2026).",
+  "sources_es": "Federación Helénica de Fútbol, 17 nov 2026: la HFF apoya a Diallo|https://www.epo.gr/en/articles/hff-supports-philippe-diallo-fifa-presidency\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 16 nov 2026: la UEFA respalda a Diallo|https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
  },
  {
   "name": "Hungary",
@@ -2306,12 +2306,12 @@
   "status": "inf_d",
   "position": "Infantino, declared",
   "feat": "Mexico",
-  "date": null,
-  "notes": "Publicly endorsed Infantino for 2027-2031.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-11-21",
+  "notes": "The Mexican Football Federation ratified its support for Infantino for the 2027-2031 term (Nov 21, 2026).\nPublicly endorsed Infantino for 2027-2031.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (agencies), Nov 21, 2026: Mexican federation backs Infantino|https://www.infobae.com/espana/agencias/2026/11/22/la-federacion-mexicana-de-futbol-anuncia-su-apoyo-a-gianni-infantino/\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "México",
-  "notes_es": "Respaldó públicamente a Infantino para 2027-2031.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "La Federación Mexicana de Fútbol ratificó su apoyo a Infantino para el periodo 2027-2031 (21 nov 2026).\nRespaldó públicamente a Infantino para 2027-2031.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (agencias), 21 nov 2026: la federación mexicana respalda a Infantino|https://www.infobae.com/espana/agencias/2026/11/22/la-federacion-mexicana-de-futbol-anuncia-su-apoyo-a-gianni-infantino/\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Montserrat",

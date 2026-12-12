@@ -1,5 +1,25 @@
 [
  {
+  "id": 44,
+  "date": "2026-12-10",
+  "kind": "context",
+  "headline": "Tashima rules out withdrawing from the FIFA presidential race",
+  "members": "",
+  "outlet": "Reuters via The Star",
+  "url": "https://www.thestar.com.my/sport/football/2026/12/10/soccer-japan039s-tashima-rules-out-withdrawal-from-fifa-race-despite-long-odds",
+  "headline_es": "Tashima descarta retirarse de la carrera por la presidencia de la FIFA"
+ },
+ {
+  "id": 41,
+  "date": "2026-12-08",
+  "kind": "context",
+  "headline": "Tashima says he and Diallo have agreed to work together",
+  "members": "",
+  "outlet": "Reuters via KELO",
+  "url": "https://kelo.com/2026/12/08/soccer-most-east-asian-federations-back-infantino-for-reelection-as-fifa-president/",
+  "headline_es": "Tashima dice que él y Diallo acordaron trabajar juntos"
+ },
+ {
   "id": 40,
   "date": "2026-12-07",
   "kind": "endorsement",
@@ -18,6 +38,16 @@
   "outlet": "Inside World Football",
   "url": "https://www.insideworldfootball.com/2026/11/30/uefa-demands-probe-into-fifa-staffer-mammadov-pressuring-fas-to-vote-for-infantino/",
   "headline_es": "La UEFA pide una investigación independiente sobre denuncias de que un funcionario de la FIFA presionó a la KNVB para respaldar a Infantino; la FIFA niega irregularidades"
+ },
+ {
+  "id": 43,
+  "date": "2026-11-21",
+  "kind": "endorsement",
+  "headline": "Mexican Football Federation ratifies its support for Infantino for 2027-2031",
+  "members": "Mexico",
+  "outlet": "Infobae (agencies)",
+  "url": "https://www.infobae.com/espana/agencias/2026/11/22/la-federacion-mexicana-de-futbol-anuncia-su-apoyo-a-gianni-infantino/",
+  "headline_es": "La Federación Mexicana de Fútbol ratifica su apoyo a Infantino para 2027-2031"
  },
  {
   "id": 35,
@@ -80,6 +110,16 @@
   "headline_es": "La FIFA confirma tres candidaturas: Diallo, Infantino y Tashima"
  },
  {
+  "id": 45,
+  "date": "2026-11-18",
+  "kind": "endorsement",
+  "headline": "Royal Belgian Football Association backs Diallo for FIFA president",
+  "members": "Belgium",
+  "outlet": "RBFA",
+  "url": "https://royal-belgian-football-association.prezly.com/rbfa-supports-philippe-diallo-for-fifa-president",
+  "headline_es": "La Real Asociación Belga de Fútbol respalda a Diallo para la presidencia de la FIFA"
+ },
+ {
   "id": 36,
   "date": "2026-11-18",
   "kind": "endorsement",
@@ -118,6 +158,16 @@
   "url": "https://www.aljazeera.com/sports/2026/11/19/fifa-confirms-diallo-tashima-as-infantinos-challengers-at-2027-election",
   "id": 2,
   "headline_es": "El japonés Kozo Tashima presenta formalmente su candidatura"
+ },
+ {
+  "id": 42,
+  "date": "2026-11-17",
+  "kind": "endorsement",
+  "headline": "Greece's federation backs Diallo for FIFA president",
+  "members": "Greece",
+  "outlet": "Hellenic Football Federation",
+  "url": "https://www.epo.gr/en/articles/hff-supports-philippe-diallo-fifa-presidency",
+  "headline_es": "La federación de Grecia respalda a Diallo para la presidencia de la FIFA"
  },
  {
   "id": 39,
