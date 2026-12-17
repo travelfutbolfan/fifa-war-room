@@ -1852,11 +1852,11 @@
   "position": "Infantino, via confederation",
   "feat": "Saudi Arabia",
   "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "notes": "The Saudi Arabian Football Federation said on Aug 27, 2026 that it supports Infantino's continued efforts as FIFA president. The statement did not mention the 2027 election, so the map keeps Saudi Arabia under the AFC endorsement.\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "Al Jazeera, Aug 27, 2026: Saudi Arabia backs Infantino|https://www.aljazeera.com/sports/2026/8/27/world-cup-2034-hosts-saudi-arabia-back-infantino-amid-fifa-crisis\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Arabia Saudita",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "La Federación Saudí de Fútbol dijo el 27 ago 2026 que apoya los esfuerzos continuos de Infantino como presidente de la FIFA. El comunicado no mencionó la elección de 2027, por lo que el mapa mantiene a Arabia Saudita bajo el respaldo de la AFC.\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "Al Jazeera, 27 ago 2026: Arabia Saudita respalda a Infantino|https://www.aljazeera.com/sports/2026/8/27/world-cup-2034-hosts-saudi-arabia-back-infantino-amid-fifa-crisis\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Singapore",
@@ -2225,15 +2225,15 @@
  {
   "name": "Grenada",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Grenada",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-08-13",
+  "notes": "The Grenada Football Association issued a statement supporting Infantino on its official Instagram page (Aug 13, 2026). Inside World Football reported on Dec 11, 2026 that Grenada had publicly backed Infantino for the FIFA presidency.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "1news.az, Aug 13, 2026: Grenada backs Infantino|https://1news.az/en/news/20260813205015799-Grenada-backs-Infantino-and-refuses-to-recognize-actions-bypassing-FIFA-procedures\nInside World Football, Dec 11, 2026: Jamaica and Grenada backed Infantino|https://www.insideworldfootball.com/2026/12/11/montagliani-unopposed-for-concacaf-re-election-after-rumoured-challengers-pull-in-their-horns/\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Granada",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "La Asociación de Fútbol de Granada publicó un comunicado de apoyo a Infantino en su cuenta oficial de Instagram (13 ago 2026). Inside World Football informó el 11 dic 2026 que Granada había respaldado públicamente a Infantino para la presidencia de la FIFA.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "1news.az, 13 ago 2026: Granada respalda a Infantino|https://1news.az/en/news/20260813205015799-Grenada-backs-Infantino-and-refuses-to-recognize-actions-bypassing-FIFA-procedures\nInside World Football, 11 dic 2026: Jamaica y Granada respaldaron a Infantino|https://www.insideworldfootball.com/2026/12/11/montagliani-unopposed-for-concacaf-re-election-after-rumoured-challengers-pull-in-their-horns/\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Guatemala",
@@ -2290,15 +2290,15 @@
  {
   "name": "Jamaica",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Jamaica",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-09-28",
+  "notes": "Jamaica Football Federation president Michael Ricketts said he will support Infantino and hopes he is returned as FIFA president when elections come around (Goal, Sep 28, 2026).\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Goal, Sep 28, 2026: Ricketts backs Infantino|https://www.goal.com/en-us/lists/gianni-infantino-jamaica-jff-michael-ricketts-support-fifa/blt7b8f86a963754497\nInside World Football, Dec 11, 2026: Jamaica and Grenada backed Infantino|https://www.insideworldfootball.com/2026/12/11/montagliani-unopposed-for-concacaf-re-election-after-rumoured-challengers-pull-in-their-horns/\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Jamaica",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "El presidente de la Federación Jamaiquina de Fútbol, Michael Ricketts, dijo que apoyará a Infantino y que espera que sea reelegido presidente de la FIFA cuando lleguen las elecciones (Goal, 28 sep 2026).\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Goal, 28 sep 2026: Ricketts respalda a Infantino|https://www.goal.com/en-us/lists/gianni-infantino-jamaica-jff-michael-ricketts-support-fifa/blt7b8f86a963754497\nInside World Football, 11 dic 2026: Jamaica y Granada respaldaron a Infantino|https://www.insideworldfootball.com/2026/12/11/montagliani-unopposed-for-concacaf-re-election-after-rumoured-challengers-pull-in-their-horns/\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Mexico",

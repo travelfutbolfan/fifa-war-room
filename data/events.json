@@ -290,6 +290,16 @@
   "headline_es": "La Asociación Suiza de Fútbol retira el apoyo a Infantino que había declarado en junio"
  },
  {
+  "id": 50,
+  "date": "2026-09-28",
+  "kind": "endorsement",
+  "headline": "Jamaica Football Federation president Michael Ricketts backs Infantino's re-election",
+  "members": "Jamaica",
+  "outlet": "Goal",
+  "url": "https://www.goal.com/en-us/lists/gianni-infantino-jamaica-jff-michael-ricketts-support-fifa/blt7b8f86a963754497",
+  "headline_es": "El presidente de la Federación Jamaiquina de Fútbol, Michael Ricketts, respalda la reelección de Infantino"
+ },
+ {
   "id": 27,
   "date": "2026-09-10",
   "kind": "withdrawal",
@@ -368,6 +378,16 @@
   "url": "https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "id": 13,
   "headline_es": "New Zealand Football retira su apoyo y pide una revisión independiente"
+ },
+ {
+  "id": 51,
+  "date": "2026-08-13",
+  "kind": "endorsement",
+  "headline": "Grenada Football Association issues a statement supporting Infantino",
+  "members": "Grenada",
+  "outlet": "1news.az",
+  "url": "https://1news.az/en/news/20260813205015799-Grenada-backs-Infantino-and-refuses-to-recognize-actions-bypassing-FIFA-procedures",
+  "headline_es": "La Asociación de Fútbol de Granada emite un comunicado de apoyo a Infantino"
  },
  {
   "date": "2026-08-13",
