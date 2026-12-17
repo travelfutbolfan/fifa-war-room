@@ -1,5 +1,45 @@
 [
  {
+  "id": 49,
+  "date": "2026-12-17",
+  "kind": "endorsement",
+  "headline": "Timor-Leste's federation backs Infantino's re-election",
+  "members": "Timor-Leste",
+  "outlet": "RTP (Lusa)",
+  "url": "https://rtp.pt/noticias/mundo/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa_d1786053",
+  "headline_es": "La federación de Timor Oriental respalda la reelección de Infantino"
+ },
+ {
+  "id": 48,
+  "date": "2026-12-16",
+  "kind": "endorsement",
+  "headline": "Brazil's CBF formally backs Infantino's re-election",
+  "members": "Brazil",
+  "outlet": "CBF via Yahoo Sports",
+  "url": "https://sports.yahoo.com/soccer/articles/cbf-backs-gianni-infantinos-election-183000235.html",
+  "headline_es": "La CBF de Brasil respalda formalmente la reelección de Infantino"
+ },
+ {
+  "id": 47,
+  "date": "2026-12-15",
+  "kind": "endorsement",
+  "headline": "UNCAF's seven Central American federations back Infantino's re-election",
+  "members": "Belize|Costa Rica|El Salvador|Guatemala|Honduras|Nicaragua|Panama",
+  "outlet": "Infobae (EFE)",
+  "url": "https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/",
+  "headline_es": "Las siete federaciones centroamericanas de la UNCAF respaldan la reelección de Infantino"
+ },
+ {
+  "id": 46,
+  "date": "2026-12-11",
+  "kind": "endorsement",
+  "headline": "Argentina's AFA president Claudio Tapia reaffirms support for Infantino's re-election",
+  "members": "Argentina",
+  "outlet": "Doble Amarilla",
+  "url": "https://www.dobleamarilla.com.ar/por-el-mundo/claudio-tapia-expreso-su-apoyo-a-gianni-infantino-de-cara-a-las-elecciones-de-la-fifa_a6b1c6be53128ac0068cf11d8",
+  "headline_es": "El presidente de la AFA, Claudio Tapia, reafirma su apoyo a la reelección de Infantino"
+ },
+ {
   "id": 44,
   "date": "2026-12-10",
   "kind": "context",

@@ -1939,15 +1939,15 @@
  {
   "name": "Timor-Leste",
   "conf": "AFC",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Timor-Leste",
-  "date": null,
-  "notes": "Confederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
-  "sources": "Al Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
+  "date": "2026-12-17",
+  "notes": "Federation president Nilton Gusmão told Lusa the Timor-Leste Football Federation fully supports Infantino's re-election (RTP, Dec 17, 2026).\nConfederation: AFC president Salman bin Ibrahim Al Khalifa endorsed Infantino (reported Apr 30 and Oct 23, 2026). The AFC also called for a review of FIFA leadership around Aug 10.",
+  "sources": "RTP (Lusa), Dec 17, 2026: Timor-Leste backs Infantino's re-election|https://rtp.pt/noticias/mundo/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa_d1786053\nAl Jazeera, Apr 30, 2026: Africa and Asia back Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president",
   "name_es": "Timor Oriental",
-  "notes_es": "Confederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
-  "sources_es": "Al Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
+  "notes_es": "El presidente de la federación, Nilton Gusmão, dijo a Lusa que la Federación de Fútbol de Timor Oriental apoya plenamente la reelección de Infantino (RTP, 17 dic 2026).\nConfederación: el presidente de la AFC, Salman bin Ibrahim Al Khalifa, respaldó a Infantino (informado el 30 abr y el 23 oct 2026). La AFC también pidió una revisión del liderazgo de la FIFA hacia el 10 ago.",
+  "sources_es": "RTP (Lusa), 17 dic 2026: Timor Oriental respalda la reelección de Infantino|https://rtp.pt/noticias/mundo/timor-leste-apoia-reeleicao-de-gianni-infantino-para-a-presidencia-da-fifa_d1786053\nAl Jazeera, 30 abr 2026: África y Asia respaldan a Infantino|https://www.aljazeera.com/amp/sports/2026/4/30/africa-backing-infantino-for-unique-fourth-term-as-fifa-president"
  },
  {
   "name": "Turkmenistan",
@@ -2082,15 +2082,15 @@
  {
   "name": "Belize",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Belize",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Belice",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Bermuda",
@@ -2147,15 +2147,15 @@
  {
   "name": "Costa Rica",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Costa Rica",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Costa Rica",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Cuba",
@@ -2212,15 +2212,15 @@
  {
   "name": "El Salvador",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "El Salvador",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "El Salvador",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Grenada",
@@ -2238,15 +2238,15 @@
  {
   "name": "Guatemala",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Guatemala",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Guatemala",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Guyana",
@@ -2277,15 +2277,15 @@
  {
   "name": "Honduras",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Honduras",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Honduras",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Jamaica",
@@ -2329,28 +2329,28 @@
  {
   "name": "Nicaragua",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Nicaragua",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Nicaragua",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Panama",
   "conf": "CONCACAF",
-  "status": "und",
-  "position": "No position found",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Panama",
-  "date": null,
-  "notes": "Confederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
-  "sources": "Al Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
+  "date": "2026-12-15",
+  "notes": "UNCAF statement (reported Dec 15, 2026): the seven Central American federations, this one among them, back Infantino's re-election.\nConfederation: CONCACAF has no stated position. It called for a review of FIFA leadership around Aug 10, 2026.",
+  "sources": "Infobae (EFE), Dec 15, 2026: UNCAF federations back Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, Dec 15, 2026: Central American federations back Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, Aug 14, 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows",
   "name_es": "Panama",
-  "notes_es": "Confederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
-  "sources_es": "Al Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
+  "notes_es": "Comunicado de la UNCAF (informado el 15 dic 2026): las siete federaciones centroamericanas, entre ellas esta, respaldan la reelección de Infantino.\nConfederación: la CONCACAF no ha declarado una posición. Pidió una revisión del liderazgo de la FIFA hacia el 10 ago 2026.",
+  "sources_es": "Infobae (EFE), 15 dic 2026: las federaciones de la UNCAF respaldan a Infantino|https://www.infobae.com/espana/agencias/2026/12/15/las-siete-federaciones-de-la-union-centroamericana-apoyaran-a-infantino/\nDiario El Mundo, 15 dic 2026: las federaciones centroamericanas respaldan a Infantino|https://diario.elmundo.sv/deportes/las-federaciones-de-centroamerica-respaldan-la-reeleccion-de-gianni-infantino-al-frente-de-la-fifa\nAl Jazeera, 14 ago 2026|https://www.aljazeera.com/sports/2026/8/14/new-zealand-break-ranks-with-oceania-as-fifas-infantino-divide-grows"
  },
  {
   "name": "Puerto Rico",
@@ -2618,12 +2618,12 @@
   "status": "inf_d",
   "position": "Infantino, declared",
   "feat": "Argentina",
-  "date": null,
-  "notes": "Publicly endorsed Infantino for 2027-2031.\nConfederation: CONMEBOL backed Infantino for a fourth term (reported Apr 2026).",
-  "sources": "Wikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nThe Star, Apr 10, 2026: CONMEBOL backs Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term",
+  "date": "2026-12-11",
+  "notes": "AFA president Claudio Tapia reaffirmed support for Infantino, giving him an Argentina shirt numbered 2027 (reported Dec 11, 2026).\nPublicly endorsed Infantino for 2027-2031.\nConfederation: CONMEBOL backed Infantino for a fourth term (reported Apr 2026).",
+  "sources": "Doble Amarilla, Dec 11, 2026: Tapia backs Infantino|https://www.dobleamarilla.com.ar/por-el-mundo/claudio-tapia-expreso-su-apoyo-a-gianni-infantino-de-cara-a-las-elecciones-de-la-fifa_a6b1c6be53128ac0068cf11d8\nWikipedia: 77th FIFA Congress (secondary source)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nThe Star, Apr 10, 2026: CONMEBOL backs Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term",
   "name_es": "Argentina",
-  "notes_es": "Respaldó públicamente a Infantino para 2027-2031.\nConfederación: la CONMEBOL respaldó a Infantino para un cuarto mandato (informado en abr 2026).",
-  "sources_es": "Wikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nThe Star, 10 abr 2026: la CONMEBOL respalda a Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term"
+  "notes_es": "El presidente de la AFA, Claudio Tapia, reafirmó su apoyo a Infantino y le regaló una camiseta de Argentina con el número 2027 (informado el 11 dic 2026).\nRespaldó públicamente a Infantino para 2027-2031.\nConfederación: la CONMEBOL respaldó a Infantino para un cuarto mandato (informado en abr 2026).",
+  "sources_es": "Doble Amarilla, 11 dic 2026: Tapia respalda a Infantino|https://www.dobleamarilla.com.ar/por-el-mundo/claudio-tapia-expreso-su-apoyo-a-gianni-infantino-de-cara-a-las-elecciones-de-la-fifa_a6b1c6be53128ac0068cf11d8\nWikipedia: 77.º Congreso de la FIFA (fuente secundaria)|https://en.wikipedia.org/wiki/77th_FIFA_Congress\nThe Star, 10 abr 2026: la CONMEBOL respalda a Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term"
  },
  {
   "name": "Bolivia",
@@ -2641,15 +2641,15 @@
  {
   "name": "Brazil",
   "conf": "CONMEBOL",
-  "status": "inf_b",
-  "position": "Infantino, via confederation",
+  "status": "inf_d",
+  "position": "Infantino, declared",
   "feat": "Brazil",
-  "date": null,
-  "notes": "Confederation: CONMEBOL backed Infantino for a fourth term (reported Apr 2026).",
-  "sources": "The Star, Apr 10, 2026: CONMEBOL backs Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term",
+  "date": "2026-12-16",
+  "notes": "The Brazilian Football Confederation (CBF) formally endorsed Infantino for 2027-2031 in a letter published Dec 16, 2026.\nConfederation: CONMEBOL backed Infantino for a fourth term (reported Apr 2026).",
+  "sources": "CBF via Yahoo Sports, Dec 16, 2026: CBF backs Infantino|https://sports.yahoo.com/soccer/articles/cbf-backs-gianni-infantinos-election-183000235.html\nTerra, Dec 16, 2026: CBF backs Infantino's re-election|https://www.terra.com.br/esportes/futebol/internacional/cbf-se-manifesta-a-favor-da-reeleicao-de-gianni-infantino-na-fifa,84233455eca25670bbd60db717b18993gsonysyi.html\nThe Star, Apr 10, 2026: CONMEBOL backs Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term",
   "name_es": "Brasil",
-  "notes_es": "Confederación: la CONMEBOL respaldó a Infantino para un cuarto mandato (informado en abr 2026).",
-  "sources_es": "The Star, 10 abr 2026: la CONMEBOL respalda a Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term"
+  "notes_es": "La Confederación Brasileña de Fútbol (CBF) respaldó formalmente a Infantino para 2027-2031 en una carta publicada el 16 dic 2026.\nConfederación: la CONMEBOL respaldó a Infantino para un cuarto mandato (informado en abr 2026).",
+  "sources_es": "CBF vía Yahoo Sports, 16 dic 2026: la CBF respalda a Infantino|https://sports.yahoo.com/soccer/articles/cbf-backs-gianni-infantinos-election-183000235.html\nTerra, 16 dic 2026: la CBF respalda la reelección de Infantino|https://www.terra.com.br/esportes/futebol/internacional/cbf-se-manifesta-a-favor-da-reeleicao-de-gianni-infantino-na-fifa,84233455eca25670bbd60db717b18993gsonysyi.html\nThe Star, 10 abr 2026: la CONMEBOL respalda a Infantino|https://www.thestar.com.my/sport/football/2026/04/10/soccer-south-america039s-conmebol-backs-fifa-president-infantino-for-fourth-term"
  },
  {
   "name": "Chile",
